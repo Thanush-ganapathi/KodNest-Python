@@ -1,0 +1,10 @@
+user_name=input()
+user_age=int(input())
+user_hieght=float(input())
+user_agreement=bool(input()) 
+
+print("Summary Details:")
+print(f"Name: {user_name}")
+print(f"Age: {user_age}")
+print(f"Hieght: {user_hieght}")
+print(f"Agreed to terms: {user_agreement}")
