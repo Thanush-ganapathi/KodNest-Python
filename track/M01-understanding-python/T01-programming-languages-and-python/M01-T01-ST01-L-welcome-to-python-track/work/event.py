@@ -10,4 +10,3 @@ print(f"Age: {participant_age}")
 print(f"Contribution Made: {contribution_amount}")
 print(f"Needs Transportation: {needs_transportation}")
 print(f"Total: {total_fee}")
-

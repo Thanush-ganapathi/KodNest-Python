@@ -8,3 +8,4 @@ print(f"Name: {user_name}")
 print(f"Item count: {items_count}")
 print(f"Total Budget: $t{total_budget}")
 print(f"Has coupon: {has_coupon}")
+

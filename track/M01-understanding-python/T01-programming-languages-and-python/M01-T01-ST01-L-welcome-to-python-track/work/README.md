@@ -45,3 +45,6 @@ the logic remained same .
 the way of writing a code ,as in psuedocode the code is casually written without any specific indentations ,whereas in python we have to follow rules and certain indentations to write a code.
 
 7.programming helps me in understanding the problem and provide the requested output.
+
+8.why programming language exist?
+
